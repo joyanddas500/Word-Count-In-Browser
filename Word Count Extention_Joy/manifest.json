@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Word Count",
+  "version": "1.0",
+  "description": "Shows word count for selected text instantly",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "icons": {
+    "16": "icon.jpeg",
+    "48": "icon.jpeg",
+    "128": "icon.jpeg"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icon.jpeg",
+      "48": "icon.jpeg",
+      "128": "icon.jpeg"
+    }
+  }
+}
